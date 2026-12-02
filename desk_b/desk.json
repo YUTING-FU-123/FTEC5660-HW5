@@ -1,0 +1,17 @@
+{
+ "desk": "Second desk (different house style)",
+ "files": {
+  "learn": {
+   "items": 43,
+   "dropped": 37
+  },
+  "check": {
+   "items": 53,
+   "dropped": 47
+  },
+  "test": {
+   "items": 57,
+   "dropped": 43
+  }
+ }
+}
