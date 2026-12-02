@@ -1,6 +1,5 @@
 .env
 .venv/
 __pycache__/
-best_instructions.txt
-history.csv
+# The handout requires best_instructions.txt and history.csv in the repository, so they are tracked.
 results.csv
