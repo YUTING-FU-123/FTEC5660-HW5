@@ -7,9 +7,15 @@ the prompt, so the analyst has to learn it from last quarter's answered question
 and nothing else.
 
 This repository is that loop. On the public desk (Harbour Equity Research) it goes from **55/100 with the
-starter instructions to 100/100**, in 180 model calls and 1.6 minutes. On a second desk whose house style
-is the *opposite* of Harbour's, the same code goes from 49% to 100% on the check set in one optimizer
-round and scores 57/57 on the unseen test questions.
+starter instructions to 100/100**, in about 180 model calls and two minutes. On a second desk whose house
+style is the *opposite* of Harbour's, the same code goes from 49% to 100% on the check set in one
+optimizer round and scores 57/57 on the unseen test questions.
+
+Repeated runs move by about one question — three runs of the loop on the public desk scored 100, 100 and
+99 on `test.json`, and the answers change because the analyst is a language model even at temperature 0.
+The artefacts in this repository (`best_instructions.txt`, `history.csv`, `results.csv`) are from the run
+that scored 100, and the instructions they contain are what the loop fits deterministically, so a re-run
+reproduces the same rules.
 
 | Run | Plain instructions | Round 0 (style fitted) | Round 1 (optimizer) | test.json |
 |---|---|---|---|---|
